@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: german-codenames-backend
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: FRONTEND_URL
+        fromService:
+          type: web
+          name: german-codenames-frontend
+          property: url
+    healthCheckPath: /health

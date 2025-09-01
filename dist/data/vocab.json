@@ -1,0 +1,912 @@
+[
+    {
+        "id": "1",
+        "word_de": "das Haus",
+        "word_en": "house",
+        "level": "A1",
+        "category": "home"
+    },
+    {
+        "id": "2",
+        "word_de": "die Katze",
+        "word_en": "cat",
+        "level": "A1",
+        "category": "animals"
+    },
+    {
+        "id": "3",
+        "word_de": "der Hund",
+        "word_en": "dog",
+        "level": "A1",
+        "category": "animals"
+    },
+    {
+        "id": "4",
+        "word_de": "das Auto",
+        "word_en": "car",
+        "level": "A1",
+        "category": "transport"
+    },
+    {
+        "id": "5",
+        "word_de": "die Schule",
+        "word_en": "school",
+        "level": "A1",
+        "category": "education"
+    },
+    {
+        "id": "6",
+        "word_de": "das Buch",
+        "word_en": "book",
+        "level": "A1",
+        "category": "education"
+    },
+    {
+        "id": "7",
+        "word_de": "der Apfel",
+        "word_en": "apple",
+        "level": "A1",
+        "category": "food"
+    },
+    {
+        "id": "8",
+        "word_de": "das Wasser",
+        "word_en": "water",
+        "level": "A1",
+        "category": "food"
+    },
+    {
+        "id": "9",
+        "word_de": "die Familie",
+        "word_en": "family",
+        "level": "A1",
+        "category": "people"
+    },
+    {
+        "id": "10",
+        "word_de": "der Vater",
+        "word_en": "father",
+        "level": "A1",
+        "category": "people"
+    },
+    {
+        "id": "11",
+        "word_de": "die Mutter",
+        "word_en": "mother",
+        "level": "A1",
+        "category": "people"
+    },
+    {
+        "id": "12",
+        "word_de": "das Kind",
+        "word_en": "child",
+        "level": "A1",
+        "category": "people"
+    },
+    {
+        "id": "13",
+        "word_de": "groß",
+        "word_en": "big",
+        "level": "A1",
+        "category": "adjectives"
+    },
+    {
+        "id": "14",
+        "word_de": "klein",
+        "word_en": "small",
+        "level": "A1",
+        "category": "adjectives"
+    },
+    {
+        "id": "15",
+        "word_de": "rot",
+        "word_en": "red",
+        "level": "A1",
+        "category": "colors"
+    },
+    {
+        "id": "16",
+        "word_de": "blau",
+        "word_en": "blue",
+        "level": "A1",
+        "category": "colors"
+    },
+    {
+        "id": "17",
+        "word_de": "grün",
+        "word_en": "green",
+        "level": "A1",
+        "category": "colors"
+    },
+    {
+        "id": "18",
+        "word_de": "gelb",
+        "word_en": "yellow",
+        "level": "A1",
+        "category": "colors"
+    },
+    {
+        "id": "19",
+        "word_de": "schwarz",
+        "word_en": "black",
+        "level": "A1",
+        "category": "colors"
+    },
+    {
+        "id": "20",
+        "word_de": "weiß",
+        "word_en": "white",
+        "level": "A1",
+        "category": "colors"
+    },
+    {
+        "id": "21",
+        "word_de": "eins",
+        "word_en": "one",
+        "level": "A1",
+        "category": "numbers"
+    },
+    {
+        "id": "22",
+        "word_de": "zwei",
+        "word_en": "two",
+        "level": "A1",
+        "category": "numbers"
+    },
+    {
+        "id": "23",
+        "word_de": "drei",
+        "word_en": "three",
+        "level": "A1",
+        "category": "numbers"
+    },
+    {
+        "id": "24",
+        "word_de": "vier",
+        "word_en": "four",
+        "level": "A1",
+        "category": "numbers"
+    },
+    {
+        "id": "25",
+        "word_de": "fünf",
+        "word_en": "five",
+        "level": "A1",
+        "category": "numbers"
+    },
+    {
+        "id": "26",
+        "word_de": "das Brot",
+        "word_en": "bread",
+        "level": "A1",
+        "category": "food"
+    },
+    {
+        "id": "27",
+        "word_de": "die Milch",
+        "word_en": "milk",
+        "level": "A1",
+        "category": "food"
+    },
+    {
+        "id": "28",
+        "word_de": "der Käse",
+        "word_en": "cheese",
+        "level": "A1",
+        "category": "food"
+    },
+    {
+        "id": "29",
+        "word_de": "das Fleisch",
+        "word_en": "meat",
+        "level": "A1",
+        "category": "food"
+    },
+    {
+        "id": "30",
+        "word_de": "der Fisch",
+        "word_en": "fish",
+        "level": "A1",
+        "category": "food"
+    },
+    {
+        "id": "31",
+        "word_de": "der Tisch",
+        "word_en": "table",
+        "level": "A1",
+        "category": "home"
+    },
+    {
+        "id": "32",
+        "word_de": "der Stuhl",
+        "word_en": "chair",
+        "level": "A1",
+        "category": "home"
+    },
+    {
+        "id": "33",
+        "word_de": "das Bett",
+        "word_en": "bed",
+        "level": "A1",
+        "category": "home"
+    },
+    {
+        "id": "34",
+        "word_de": "die Tür",
+        "word_en": "door",
+        "level": "A1",
+        "category": "home"
+    },
+    {
+        "id": "35",
+        "word_de": "das Fenster",
+        "word_en": "window",
+        "level": "A1",
+        "category": "home"
+    },
+    {
+        "id": "36",
+        "word_de": "gehen",
+        "word_en": "to go",
+        "level": "A1",
+        "category": "verbs"
+    },
+    {
+        "id": "37",
+        "word_de": "kommen",
+        "word_en": "to come",
+        "level": "A1",
+        "category": "verbs"
+    },
+    {
+        "id": "38",
+        "word_de": "sehen",
+        "word_en": "to see",
+        "level": "A1",
+        "category": "verbs"
+    },
+    {
+        "id": "39",
+        "word_de": "hören",
+        "word_en": "to hear",
+        "level": "A1",
+        "category": "verbs"
+    },
+    {
+        "id": "40",
+        "word_de": "sprechen",
+        "word_en": "to speak",
+        "level": "A1",
+        "category": "verbs"
+    },
+    {
+        "id": "41",
+        "word_de": "der Freund",
+        "word_en": "friend (male)",
+        "level": "A2",
+        "category": "people"
+    },
+    {
+        "id": "42",
+        "word_de": "die Freundin",
+        "word_en": "friend (female)",
+        "level": "A2",
+        "category": "people"
+    },
+    {
+        "id": "43",
+        "word_de": "der Lehrer",
+        "word_en": "teacher (male)",
+        "level": "A2",
+        "category": "people"
+    },
+    {
+        "id": "44",
+        "word_de": "die Lehrerin",
+        "word_en": "teacher (female)",
+        "level": "A2",
+        "category": "people"
+    },
+    {
+        "id": "45",
+        "word_de": "der Arzt",
+        "word_en": "doctor (male)",
+        "level": "A2",
+        "category": "people"
+    },
+    {
+        "id": "46",
+        "word_de": "die Ärztin",
+        "word_en": "doctor (female)",
+        "level": "A2",
+        "category": "people"
+    },
+    {
+        "id": "47",
+        "word_de": "das Krankenhaus",
+        "word_en": "hospital",
+        "level": "A2",
+        "category": "places"
+    },
+    {
+        "id": "48",
+        "word_de": "der Supermarkt",
+        "word_en": "supermarket",
+        "level": "A2",
+        "category": "places"
+    },
+    {
+        "id": "49",
+        "word_de": "das Restaurant",
+        "word_en": "restaurant",
+        "level": "A2",
+        "category": "places"
+    },
+    {
+        "id": "50",
+        "word_de": "der Bahnhof",
+        "word_en": "train station",
+        "level": "A2",
+        "category": "places"
+    },
+    {
+        "id": "51",
+        "word_de": "das Flugzeug",
+        "word_en": "airplane",
+        "level": "A2",
+        "category": "transport"
+    },
+    {
+        "id": "52",
+        "word_de": "der Zug",
+        "word_en": "train",
+        "level": "A2",
+        "category": "transport"
+    },
+    {
+        "id": "53",
+        "word_de": "der Bus",
+        "word_en": "bus",
+        "level": "A2",
+        "category": "transport"
+    },
+    {
+        "id": "54",
+        "word_de": "das Fahrrad",
+        "word_en": "bicycle",
+        "level": "A2",
+        "category": "transport"
+    },
+    {
+        "id": "55",
+        "word_de": "arbeiten",
+        "word_en": "to work",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "56",
+        "word_de": "lernen",
+        "word_en": "to learn",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "57",
+        "word_de": "studieren",
+        "word_en": "to study",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "58",
+        "word_de": "kochen",
+        "word_en": "to cook",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "59",
+        "word_de": "einkaufen",
+        "word_en": "to shop",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "60",
+        "word_de": "schlafen",
+        "word_en": "to sleep",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "61",
+        "word_de": "das Wetter",
+        "word_en": "weather",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "62",
+        "word_de": "die Sonne",
+        "word_en": "sun",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "63",
+        "word_de": "der Regen",
+        "word_en": "rain",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "64",
+        "word_de": "der Schnee",
+        "word_en": "snow",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "65",
+        "word_de": "warm",
+        "word_en": "warm",
+        "level": "A2",
+        "category": "adjectives"
+    },
+    {
+        "id": "66",
+        "word_de": "kalt",
+        "word_en": "cold",
+        "level": "A2",
+        "category": "adjectives"
+    },
+    {
+        "id": "67",
+        "word_de": "heiß",
+        "word_en": "hot",
+        "level": "A2",
+        "category": "adjectives"
+    },
+    {
+        "id": "68",
+        "word_de": "das Geld",
+        "word_en": "money",
+        "level": "A2",
+        "category": "economy"
+    },
+    {
+        "id": "69",
+        "word_de": "kaufen",
+        "word_en": "to buy",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "70",
+        "word_de": "verkaufen",
+        "word_en": "to sell",
+        "level": "A2",
+        "category": "verbs"
+    },
+    {
+        "id": "71",
+        "word_de": "die Kleidung",
+        "word_en": "clothing",
+        "level": "A2",
+        "category": "clothes"
+    },
+    {
+        "id": "72",
+        "word_de": "das Hemd",
+        "word_en": "shirt",
+        "level": "A2",
+        "category": "clothes"
+    },
+    {
+        "id": "73",
+        "word_de": "die Hose",
+        "word_en": "pants",
+        "level": "A2",
+        "category": "clothes"
+    },
+    {
+        "id": "74",
+        "word_de": "die Schuhe",
+        "word_en": "shoes",
+        "level": "A2",
+        "category": "clothes"
+    },
+    {
+        "id": "75",
+        "word_de": "der Hut",
+        "word_en": "hat",
+        "level": "A2",
+        "category": "clothes"
+    },
+    {
+        "id": "76",
+        "word_de": "verstehen",
+        "word_en": "to understand",
+        "level": "B1",
+        "category": "verbs"
+    },
+    {
+        "id": "77",
+        "word_de": "erklären",
+        "word_en": "to explain",
+        "level": "B1",
+        "category": "verbs"
+    },
+    {
+        "id": "78",
+        "word_de": "entscheiden",
+        "word_en": "to decide",
+        "level": "B1",
+        "category": "verbs"
+    },
+    {
+        "id": "79",
+        "word_de": "bedeuten",
+        "word_en": "to mean",
+        "level": "B1",
+        "category": "verbs"
+    },
+    {
+        "id": "80",
+        "word_de": "entwickeln",
+        "word_en": "to develop",
+        "level": "B1",
+        "category": "verbs"
+    },
+    {
+        "id": "81",
+        "word_de": "die Erfahrung",
+        "word_en": "experience",
+        "level": "B1",
+        "category": "abstract"
+    },
+    {
+        "id": "82",
+        "word_de": "die Möglichkeit",
+        "word_en": "possibility",
+        "level": "B1",
+        "category": "abstract"
+    },
+    {
+        "id": "83",
+        "word_de": "das Problem",
+        "word_en": "problem",
+        "level": "B1",
+        "category": "abstract"
+    },
+    {
+        "id": "84",
+        "word_de": "die Lösung",
+        "word_en": "solution",
+        "level": "B1",
+        "category": "abstract"
+    },
+    {
+        "id": "85",
+        "word_de": "das Gefühl",
+        "word_en": "feeling",
+        "level": "B1",
+        "category": "emotions"
+    },
+    {
+        "id": "86",
+        "word_de": "glücklich",
+        "word_en": "happy",
+        "level": "B1",
+        "category": "emotions"
+    },
+    {
+        "id": "87",
+        "word_de": "traurig",
+        "word_en": "sad",
+        "level": "B1",
+        "category": "emotions"
+    },
+    {
+        "id": "88",
+        "word_de": "wütend",
+        "word_en": "angry",
+        "level": "B1",
+        "category": "emotions"
+    },
+    {
+        "id": "89",
+        "word_de": "müde",
+        "word_en": "tired",
+        "level": "B1",
+        "category": "emotions"
+    },
+    {
+        "id": "90",
+        "word_de": "die Umwelt",
+        "word_en": "environment",
+        "level": "B1",
+        "category": "nature"
+    },
+    {
+        "id": "91",
+        "word_de": "der Baum",
+        "word_en": "tree",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "92",
+        "word_de": "die Blume",
+        "word_en": "flower",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "93",
+        "word_de": "der Berg",
+        "word_en": "mountain",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "94",
+        "word_de": "das Meer",
+        "word_en": "sea",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "95",
+        "word_de": "der Fluss",
+        "word_en": "river",
+        "level": "A2",
+        "category": "nature"
+    },
+    {
+        "id": "96",
+        "word_de": "die Technologie",
+        "word_en": "technology",
+        "level": "B1",
+        "category": "technology"
+    },
+    {
+        "id": "97",
+        "word_de": "der Computer",
+        "word_en": "computer",
+        "level": "A2",
+        "category": "technology"
+    },
+    {
+        "id": "98",
+        "word_de": "das Handy",
+        "word_en": "mobile phone",
+        "level": "A2",
+        "category": "technology"
+    },
+    {
+        "id": "99",
+        "word_de": "das Internet",
+        "word_en": "internet",
+        "level": "A2",
+        "category": "technology"
+    },
+    {
+        "id": "100",
+        "word_de": "die E-Mail",
+        "word_en": "email",
+        "level": "A2",
+        "category": "technology"
+    },
+    {
+        "id": "101",
+        "word_de": "der Sport",
+        "word_en": "sport",
+        "level": "A2",
+        "category": "activities"
+    },
+    {
+        "id": "102",
+        "word_de": "der Fußball",
+        "word_en": "football/soccer",
+        "level": "A2",
+        "category": "activities"
+    },
+    {
+        "id": "103",
+        "word_de": "schwimmen",
+        "word_en": "to swim",
+        "level": "A2",
+        "category": "activities"
+    },
+    {
+        "id": "104",
+        "word_de": "laufen",
+        "word_en": "to run",
+        "level": "A2",
+        "category": "activities"
+    },
+    {
+        "id": "105",
+        "word_de": "tanzen",
+        "word_en": "to dance",
+        "level": "A2",
+        "category": "activities"
+    },
+    {
+        "id": "106",
+        "word_de": "die Musik",
+        "word_en": "music",
+        "level": "A2",
+        "category": "culture"
+    },
+    {
+        "id": "107",
+        "word_de": "der Film",
+        "word_en": "movie",
+        "level": "A2",
+        "category": "culture"
+    },
+    {
+        "id": "108",
+        "word_de": "das Theater",
+        "word_en": "theater",
+        "level": "A2",
+        "category": "culture"
+    },
+    {
+        "id": "109",
+        "word_de": "die Kunst",
+        "word_en": "art",
+        "level": "B1",
+        "category": "culture"
+    },
+    {
+        "id": "110",
+        "word_de": "das Museum",
+        "word_en": "museum",
+        "level": "A2",
+        "category": "culture"
+    },
+    {
+        "id": "111",
+        "word_de": "die Gesundheit",
+        "word_en": "health",
+        "level": "B1",
+        "category": "health"
+    },
+    {
+        "id": "112",
+        "word_de": "krank",
+        "word_en": "sick",
+        "level": "A2",
+        "category": "health"
+    },
+    {
+        "id": "113",
+        "word_de": "gesund",
+        "word_en": "healthy",
+        "level": "A2",
+        "category": "health"
+    },
+    {
+        "id": "114",
+        "word_de": "der Kopf",
+        "word_en": "head",
+        "level": "A1",
+        "category": "body"
+    },
+    {
+        "id": "115",
+        "word_de": "die Hand",
+        "word_en": "hand",
+        "level": "A1",
+        "category": "body"
+    },
+    {
+        "id": "116",
+        "word_de": "der Fuß",
+        "word_en": "foot",
+        "level": "A1",
+        "category": "body"
+    },
+    {
+        "id": "117",
+        "word_de": "das Auge",
+        "word_en": "eye",
+        "level": "A1",
+        "category": "body"
+    },
+    {
+        "id": "118",
+        "word_de": "das Ohr",
+        "word_en": "ear",
+        "level": "A1",
+        "category": "body"
+    },
+    {
+        "id": "119",
+        "word_de": "die Zeit",
+        "word_en": "time",
+        "level": "A2",
+        "category": "time"
+    },
+    {
+        "id": "120",
+        "word_de": "heute",
+        "word_en": "today",
+        "level": "A1",
+        "category": "time"
+    },
+    {
+        "id": "121",
+        "word_de": "morgen",
+        "word_en": "tomorrow",
+        "level": "A1",
+        "category": "time"
+    },
+    {
+        "id": "122",
+        "word_de": "gestern",
+        "word_en": "yesterday",
+        "level": "A1",
+        "category": "time"
+    },
+    {
+        "id": "123",
+        "word_de": "die Woche",
+        "word_en": "week",
+        "level": "A1",
+        "category": "time"
+    },
+    {
+        "id": "124",
+        "word_de": "der Monat",
+        "word_en": "month",
+        "level": "A1",
+        "category": "time"
+    },
+    {
+        "id": "125",
+        "word_de": "das Jahr",
+        "word_en": "year",
+        "level": "A1",
+        "category": "time"
+    },
+    {
+        "id": "126",
+        "word_de": "interessant",
+        "word_en": "interesting",
+        "level": "B1",
+        "category": "adjectives"
+    },
+    {
+        "id": "127",
+        "word_de": "langweilig",
+        "word_en": "boring",
+        "level": "B1",
+        "category": "adjectives"
+    },
+    {
+        "id": "128",
+        "word_de": "schwierig",
+        "word_en": "difficult",
+        "level": "B1",
+        "category": "adjectives"
+    },
+    {
+        "id": "129",
+        "word_de": "einfach",
+        "word_en": "easy/simple",
+        "level": "A2",
+        "category": "adjectives"
+    },
+    {
+        "id": "130",
+        "word_de": "wichtig",
+        "word_en": "important",
+        "level": "B1",
+        "category": "adjectives"
+    }
+]
